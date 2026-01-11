@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playing Cards</title>
+  <style>
+    /* Main container */
+    #playing-cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    /* Card styling */
+    .card {
+      display: flex;
+      justify-content: space-between;
+      width: 150px;
+      height: 200px;
+      border: 2px solid black;
+      padding: 10px;
+      font-size: 24px;
+    }
+
+    /* Left, middle, right sections */
+    .left {
+      align-self: flex-start;
+    }
+
+    .middle {
+      align-self: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .right {
+      align-self: flex-end;
+    }
+  </style>
+</head>
+<body>
+  <main id="playing-cards">
+    <div class="card">
+      <div class="left">♠</div>
+      <div class="middle">
+        <span>A</span>
+        <span>♠</span>
+      </div>
+      <div class="right">♠</div>
+    </div>
+
+    <div class="card">
+      <div class="left">♥</div>
+      <div class="middle">
+        <span>K</span>
+        <span>♥</span>
+      </div>
+      <div class="right">♥</div>
+    </div>
+
+    <div class="card">
+      <div class="left">♦</div>
+      <div class="middle">
+        <span>Q</span>
+        <span>♦</span>
+      </div>
+      <div class="right">♦</div>
+    </div>
+    <div class="card">
+  <div class="left">♣</div>
+  <div class="middle">
+    <span>J</span>
+    <span>♣</span>
+  </div>
+  <div class="right">♣</div>
+</div>
+  </main>
+</body>
+</html>
